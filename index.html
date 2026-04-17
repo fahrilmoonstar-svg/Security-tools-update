@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahril Project | Cybersecurity Developer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            color: #00ff9d;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            border: 1px solid #00ff9d;
+            box-shadow: 0 0 30px rgba(0, 255, 157, 0.2);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px #00ff9d;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #00ff9d20;
+            border: 1px solid #00ff9d;
+            border-radius: 20px;
+            padding: 5px 15px;
+            font-size: 0.8em;
+            margin: 10px 0;
+        }
+
+        .project-list {
+            text-align: left;
+            margin: 30px 0;
+            padding: 20px;
+            background: #0a0e27;
+            border-radius: 15px;
+        }
+
+        .project-item {
+            margin: 15px 0;
+            padding: 10px;
+            border-left: 3px solid #00ff9d;
+            transition: transform 0.3s;
+        }
+
+        .project-item:hover {
+            transform: translateX(10px);
+            background: #00ff9d10;
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: #00ff9d;
+        }
+
+        .project-desc {
+            font-size: 0.8em;
+            color: #ccc;
+            margin-top: 5px;
+        }
+
+        button {
+            background: #00ff9d;
+            color: #0a0e27;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px 0;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 255, 157, 0.5);
+            background: #00cc7a;
+        }
+
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            color: #00ff9d;
+            text-decoration: none;
+            font-size: 0.9em;
+            border: 1px solid #00ff9d;
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #00ff9d;
+            color: #0a0e27;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.7em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚡ Fahril Project</h1>
+        <div class="badge">Cybersecurity Researcher & Python Developer</div>
+
+        <div class="project-list">
+            <div class="project-item">
+                <div class="project-title">🔍 SQL Injection Detector</div>
+                <div class="project-desc">Python script untuk mendeteksi celah SQL Injection pada website</div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">🛡️ XSS Hunter</div>
+                <div class="project-desc">Mendeteksi celah Cross-Site Scripting (XSS) secara otomatis</div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">📱 Termux Security Tools</div>
+                <div class="project-desc">Berjalan di Android tanpa komputer, menggunakan Termux</div>
+            </div>
+        </div>
+
+        <button id="btn">🚀 Kunjungi Project Saya</button>
+
+        <div class="social-links">
+            <a href="https://github.com/fahrilmoonstar-svg" target="_blank">GitHub</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Documentation</a>
+        </div>
+
+        <footer>
+            © 2026 Fahril | Cybersecurity Enthusiast
+        </footer>
+    </div>
+
+    <script>
+        const btn = document.getElementById("btn");
+        btn.style.cursor = "pointer";
+        
+        btn.onclick = () => {
+            window.location.href = 'https://fahrilmoonstar-svg.github.io/Security-tools/';
+        }
+    </script>
+</body>
+</html>
